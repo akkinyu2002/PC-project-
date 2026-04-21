@@ -30,6 +30,7 @@ whitelist:
   - AfterFX.exe
   - Blender.exe
   - Resolve.exe
+  - CapCut.exe
 
 blacklist: []
 
