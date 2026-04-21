@@ -1,0 +1,32 @@
+thresholds:
+  cpu: 90
+  ram: 90
+  gpu: 90
+  sustain_seconds: 5
+
+sampling:
+  interval_seconds: 1
+  top_k: 5
+
+policy:
+  mode: suggest   # suggest | auto
+  cooldown_seconds: 30
+  max_kills_per_cycle: 2
+
+weights:
+  cpu: 0.6
+  ram: 0.4
+
+whitelist:
+  - System
+  - Idle
+  - explorer.exe
+  - svchost.exe
+  - csrss.exe
+  - winlogon.exe
+
+blacklist: []
+
+logging:
+  level: INFO
+  file: optimizer.log
