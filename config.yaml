@@ -24,6 +24,12 @@ whitelist:
   - svchost.exe
   - csrss.exe
   - winlogon.exe
+  - Photoshop.exe
+  - Illustrator.exe
+  - PremierePro.exe
+  - AfterFX.exe
+  - Blender.exe
+  - Resolve.exe
 
 blacklist: []
 
