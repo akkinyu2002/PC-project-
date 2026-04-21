@@ -1,8 +1,8 @@
 thresholds:
-  cpu: 90
-  ram: 90
-  gpu: 90
-  sustain_seconds: 5
+  cpu: 95
+  ram: 92
+  gpu: 97
+  sustain_seconds: 8
 
 sampling:
   interval_seconds: 1
