@@ -10,8 +10,8 @@ sampling:
 
 policy:
   mode: suggest   # suggest | auto
-  cooldown_seconds: 30
-  max_kills_per_cycle: 2
+  cooldown_seconds: 60
+  max_kills_per_cycle: 1
 
 weights:
   cpu: 0.6
